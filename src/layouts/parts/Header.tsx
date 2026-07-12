@@ -51,7 +51,7 @@ export default function Header() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <img
-              src="/airo-assets/images/logo/horizontal"
+              src="/assets/uploads/airo-logo-shimmer-horizontal.svg"
               alt="SS Logo"
               className="h-10 w-auto object-contain shrink-0"
               onError={(e) => {
