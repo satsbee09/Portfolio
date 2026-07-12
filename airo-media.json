@@ -1,0 +1,106 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png",
+    "searchQuery": "Minimal monogram logo \"SS\" — two bold geometric letters in electric neon green o",
+    "alternatives": [
+      "/airo-assets/uploads/airo-logo-shimmer-horizontal.svg"
+    ],
+    "solidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-solid-6c8f86d5d45dca9ed3594a850e1a126e/logo-ss-6c8f86.png"
+    },
+    "reversedUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-reversed-5e83a1d6301633559aa19c3d5c6564ed/logo-ss-5e83a1.png"
+    },
+    "reversedSolidUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-reversed-solid-25baadc161fd843f41721e49baa7b149/logo-ss-25baad.png"
+    },
+    "mockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-mockup-0589561885bbbf6c7ee873d8bd69ea58/logo-ss-058956.png"
+    },
+    "landscapeMockupUrlMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-mockup-0589561885bbbf6c7ee873d8bd69ea58/logo-ss-058956.png"
+    },
+    "logoSourceMap": {
+      "https://isteam.wsimg.com/genai-assistant/logoagent/customer/e827961d-eabf-4fe7-8800-b223a6ec0ba3/session/89db3443-b5da-4d07-a703-7526e9239859/horizontal-transparent-0a9bd671e8a2ec74b0838f9c3498ebb3/logo-ss-0a9bd6.png": {
+        "sessionId": "89db3443-b5da-4d07-a703-7526e9239859",
+        "logoId": "0a9bd671"
+      }
+    },
+    "userModified": false,
+    "createdAt": "2026-06-18T15:59:24.701Z",
+    "lastUpdated": "2026-06-18T16:00:25.878Z"
+  },
+  "blog/react-performance": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1427143523",
+    "searchQuery": "React JavaScript code developer laptop dark screen programming",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1327335584",
+      "https://img1.wsimg.com/isteam/getty/2235936702"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-18T16:09:44.793Z",
+    "lastUpdated": "2026-06-18T16:09:44.793Z",
+    "gettyId": "1427143523",
+    "alternativeGettyIds": [
+      "1327335584",
+      "2235936702"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography"
+  },
+  "blog/system-design": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1485907939",
+    "searchQuery": "system design architecture diagram software engineering whiteboard",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2154561873",
+      "https://img1.wsimg.com/isteam/getty/170152044"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-18T16:09:45.599Z",
+    "lastUpdated": "2026-06-18T16:09:45.599Z",
+    "gettyId": "1485907939",
+    "alternativeGettyIds": [
+      "2154561873",
+      "170152044"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography"
+  },
+  "blog/git-workflow": {
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1646501089",
+    "searchQuery": "git version control terminal command line developer workflow",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2148178474",
+      "https://img1.wsimg.com/isteam/getty/1487286434"
+    ],
+    "userModified": false,
+    "createdAt": "2026-06-18T16:09:46.363Z",
+    "lastUpdated": "2026-06-18T16:09:46.363Z",
+    "gettyId": "1646501089",
+    "alternativeGettyIds": [
+      "2148178474",
+      "1487286434"
+    ],
+    "requestedSize": {
+      "width": 1200,
+      "height": 630,
+      "fit": "cover"
+    },
+    "orientations": "horizontal",
+    "graphicalStyles": "photography"
+  }
+}
